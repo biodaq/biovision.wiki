@@ -1,1 +1,1 @@
-[Privacy](https://tantor.de/privacy/index.html)
+[Privacy](https://tantor.de/privacy-policy/index.html)
