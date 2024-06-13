@@ -1,1 +1,1 @@
-&copy; Tantor GmbH (2024) [Privacy](https://tantor.de/privacy-policy/index.html)
+&copy; Tantor GmbH (2024) All rights reserved
